@@ -2,7 +2,7 @@
  * Disciplina: 2026-PCAP
  * Projeto   : MeuApp v5.0 - o Fliperama em Java (Aula 33)
  * Autor     : Ian Forbeck
- * LIAC      : Menu com validacao, cadastro de jogadores em fichas (classe Jogador) numa lista que cresce, e um jogo que conta as partidas de quem jogou.
+ * LIAC      : Um menu que não deixa digitar opção errada, um cadastro onde cada jogador ganha sua própria ficha numa lista dinâmica, e um jogo que registra quantas vezes cada um jogou.
  *  */
 import java.util.ArrayList;
 import java.util.Random;
